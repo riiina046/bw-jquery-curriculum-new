@@ -66,9 +66,9 @@
         // $(this)　これは超簡単に書くと、この記述の前に指定されたDOMを指定する。この場合クリックした要素である$('#q2')のこと。
         $('#q3').click(function() {
           $(this).prepend('DOMの中の前')
-                 .append('DOMの中の後')
-                 .before('DOMの前')
-                 .after('DOMの後');
+                .append('DOMの中の後')
+                .before('DOMの前')
+                .after('DOMの後');
         });
         // クリックすればわかるはず。DOMの挿入位置をよく確認して下さい。
         // なんだこの書き方はと思った人は「jQuery メソッドチェイン」でググってください。
